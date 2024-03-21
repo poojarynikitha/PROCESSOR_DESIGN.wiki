@@ -12,3 +12,6 @@
 * **ALU**
 * **Control Unit**
 
+<img width="700" alt="300" src="https://github.com/poojarynikitha/PROCESSOR_DESIGN/assets/126642704/41dbc664-a352-4bd5-96ac-b854e82f5bee">
+
+
