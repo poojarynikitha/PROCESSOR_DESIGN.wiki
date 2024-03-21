@@ -6,7 +6,7 @@
 
 
 ### It consists of 
-* **Program Counter**
+* **Processor**
 * **Instruction Memory**
 * **Register file**
 * **ALU**
